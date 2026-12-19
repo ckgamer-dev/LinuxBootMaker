@@ -43,11 +43,8 @@ nicht startfähige Systeme oder sonstige Folgeschäden. Siehe auch die Lizenz.
 ## Installation (Entwicklung)
 
 ```bash
-git clone https://github.com/DEIN-NAME/LinuxBootMaker.git
+git clone https://github.com/ckgamer-dev/LinuxBootMaker.git
 ```
-
-Projekt in Visual Studio 2022 oder Antigravity öffnen, Build mit .NET 8 SDK,
-danach die erzeugte `.exe` per Rechtsklick → **Als Administrator ausführen** starten.
 
 ## Lizenz
 

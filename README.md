@@ -48,7 +48,7 @@ git clone https://github.com/ckgamer-dev/LinuxBootMaker.git
 
 ## Lizenz
 
-MIT License, siehe [LICENSE](LICENSE).
+MIT License, siehe [MIT License](MIT License).
 
 ## Status
 
